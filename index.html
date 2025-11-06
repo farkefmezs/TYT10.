@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💖 Kız Arkadaşına Özel Esnek Çalışma Programı 🚀</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 10px;
+            /* DEĞİŞTİ: Daha nötr, hafif gri-beyaz zemin */
+            background-color: #f7f7f7; 
+            color: #333;
+            overflow-x: hidden;
+        }
+        .header {
+            text-align: center;
+            padding: 25px 0;
+            /* BAŞLIK RENGİ KALSIN, burası zaten beyaz yazılı */
+            background-color: #9c27b0;
+            color: white;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+            background-image: linear-gradient(45deg, #9c27b0, #e91e63);
+        }
+        .header h2 { font-size: 1.6em; margin: 0; } 
+        .header p { font-size: 1em; margin-top: 5px; }
+
+        /* Kar ve Kristal Efektleri kodun içinde dursun, sadece stilini siliyorum. */
+        .snow-container { display: none; } 
+        /* Veya istersen bu satırı silip .snow-container'ı tamamen kaldırabilirsin. */
+        
+        /* Accordion Stilleri */
+        .accordion-item {
+            margin-bottom: 12px;
+            /* Kenarlık Rengi koyulaştı */
+            border: 1px solid #c0a8cc;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        .accordion-item:hover {
+            transform: translateY(-2px);
+        }
+        .accordion-header {
+            /* DEĞİŞTİ: Başlık arka planını biraz daha koyu mor yaptım */
+            background-color: #d1c4e9; 
+            /* Yazı rengi daha koyu mor */
+            color: #4527a0;
+            padding: 15px;
+            cursor: pointer;
+            font-weight: bold;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 1.1em;
+            transition: background-color 0.3s;
+        }
+        .accordion-header:hover {
+            /* Hover Rengi koyulaştı */
+            background-color: #e0e0e0;
+        }
+        .accordion-content {
+            padding: 15px;
+            background-color: #fff;
+            display: none;
+        }
+        .ders-saati {
+            padding: 12px;
+            margin-bottom: 8px;
+            border-left: 6px solid;
+            border-radius: 6px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            font-size: 15px;
+        }
+        .ders-saati strong {
+            font-size: 1.05em;
+            margin-right: 5px;
+            display: block;
+            color: #212121; /* Yazı rengi koyulaştı */
+        }
+        .mini-ipucu {
+            font-size: 0.9em;
+            color: #616161; /* İpucu rengi koyulaştı */
+            padding-left: 5px;
+            border-top: 1px dashed #ddd;
+            padding-top: 5px;
+        }
+        
+        /* Ders Renk Kodları - Bunlar okunurdu, kalabilir */
+        .sayisal { border-color: #29b6f6; background-color: #e1f5fe; }
+        .sozel { border-color: #ff9800; background-color: #fff3e0; }
+        .esit-agirlik { border-color: #66bb6a; background-color: #e8f5f9; }
+        .mat { border-color: #f44336; background-color: #ffcdd2; font-weight: bold; }
+        .strateji { border-color: #ab47bc; background-color: #f3e5f5; font-style: italic; font-weight: 600;}
+    </style>
+</head>
+<body>
+
+    <div class="snow-container" style="display: none;">
+        <span class="snow">❄</span>
+        <span class="snow kristal">✨</span>
+        <span class="snow">❄</span>
+        <span class="snow kristal">✨</span>
+        <span class="snow">❄</span>
+        <span class="snow kristal">✨</span>
+        <span class="snow">❄</span>
+    </div>
+
+    <div class="header">
+        <h2>✨ SENİN İÇİN EN İYİ PROGRAM! ✨</h2>
+        <p>Günün 3 Ana Odağı ve 1 Stratejik Gelişim Saati. Her gün TYT ve AYT var! 🎯</p>
+    </div>
+
+    <div class="accordion-item">
+        <div class="accordion-header">GÜN 1: Temelleri Atıyoruz 🏗</div>
+        <div class="accordion-content">
+            <div class="ders-saati sayisal">
+                <strong>1️⃣ ODAK (TYT): 🧪 Kimya Bilimi & Atom/Periyodik Sistem (Giriş)</strong>
+                <span class="mini-ipucu">🔍 Dikkat: Simya/Kimya farklarına ve atom modelleri tarihçesine hızlıca bak.</span>
+            </div>
+            <div class="ders-saati esit-agirlik">
+                <strong>2️⃣ ODAK (TYT): 🇹🇷 Anlam Bilgisi (Cümle ve Paragraf)</strong>
+                <span class="mini-ipucu">🗣 Not: Hangi anlam (öznel/nesnel/amaç vb.) sıkıntılıysa, sadece ona yoğunlaş.</span>
+            </div>
+            <div class="ders-saati esit-agirlik">
+                <strong>3️⃣ ODAK (TYT/AYT): 📜 Tarih ve Zaman & İnsanlığın İlk Dönemleri</strong>
+                <span class="mini-ipucu">🧭 Not: TYT için kavram bilgisi, AYT için detay ilişkilendirmesi önemli.</span>
+            </div>
+            <div class="ders-saati strateji">
+                <strong>4️⃣ STRATEJİ: 🎯 Anlamadığı Konuya Bak + 📖 Kitap Oku & 📝 Paragraf Çöz</strong>
+                <span class="mini-ipucu">🌟 Ödülün: Eğer 4 odağı tamamlarsan, en sevdiğin çikolata!</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <div class="accordion-header">GÜN 2: Disiplin ve Devamlılık Zamanı 🚀</div>
+        <div class="accordion-content">
+            <div class="ders-saati sayisal">
+                <strong>1️⃣ ODAK (TYT): 🦠 Canlıların Ortak Özellikleri & Temel Bileşenler</strong>
+                <span class="mini-ipucu">🔥 Dikkat: Enzimler ve Karbonhidratlar TYT'nin kilit noktalarıdır.</span>
+            </div>
+            <div class="ders-saati esit-agirlik">
+                <strong>2️⃣ ODAK (TYT): 🗺 Coğrafi Konum & Dünya’nın Şekli ve Hareketleri</strong>
+                <span class="mini-ipucu">🌐 Not: Paralel/Meridyenler ve Eksen Eğikliği sonuçlarını karıştırma.</span>
+            </div>
+            <div class="ders-saati sozel">
+                <strong>3️⃣ ODAK (AYT): 🎭 Güzel Sanatlar ve Edebiyat & Metinlerin Sınıflandırılması</strong>
+                <span class="mini-ipucu">📚 Not: Sanat akımlarına giriş ve metin türlerinin özelliklerini ezberle.</span>
+            </div>
+            <div class="ders-saati mat">
+                <strong>4️⃣ STRATEJİ: ➕ MAT (Sadece Mat) + 📝 Paragraf Çöz</strong>
+                <span class="mini-ipucu">🌟 Ödülün: Kendine güzel bir kahve yap!</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <div class="accordion-header">GÜN 3: Hücre ve Orta Çağ Derinleşmesi ⏳</div>
+        <div class="accordion-content">
+            <div class="ders-saati sayisal">
+                <strong>1️⃣ ODAK (AYT): 🔬 Hücre / Organeller – Madde Geçişleri</strong>
+                <span class="mini-ipucu">💡 Dikkat: Aktif taşıma ve Endositoz/Ekzositoz mekanizmalarını iyi anla.</span>
+            </div>
+            <div class="ders-saati esit-agirlik">
+                <strong>2️⃣ ODAK (TYT/AYT): 🌍 Orta Çağ’da Dünya & İlk Türk Dünyası (Giriş)</strong>
+                <span class="mini-ipucu">⚔ Not: Kavimler Göçü'nün sonuçlarını TYT için hatırla.</span>
+            </div>
+            <div class="ders-saati esit-agirlik">
+                <strong>3️⃣ ODAK (TYT/AYT): 🌲 Biyoçeşitlilik & Biyomlar</strong>
+                <span class="mini-ipucu">🌱 Not: Biyomları ve karakteristik canlılarını eşleştir.</span>
+            </div>
+            <div class="ders-saati strateji">
+                <strong>4️⃣ STRATEJİ: 🎯 Anlamadığı Konuya Bak + 📖 Kitap Oku & 📝 Paragraf Çöz</strong>
+                <span class="mini-ipucu">🌟 Ödülün: En sevdiğin filmden bir sahneyi izle!</span>
+            </div>
+        </div>
+    </div>
+    
+    <div class="accordion-item">
+        <div class="accordion-header">GÜN 4: Kritik Dil ve Tarih Bağlantıları 🔗</div>
+        <div class="accordion-content">
+            <div class="ders-saati sayisal">
+                <strong>1️⃣ ODAK (TYT): ⚛ Atom ve Periyodik Sistem (Detay)</strong>
+                <span class="mini-ipucu">⚡ Dikkat: Periyodik özelliklerin (İyonlaşma enerjisi, atom yarıçapı) değişim yönlerini unutma.</span>
+            </div>
+            <div class="ders-saati esit-agirlik">
+                <strong>2️⃣ ODAK (TYT/AYT): 🗣 Dil Bilgisi (Kökler, Ekler, Cümle Çeşitleri)</strong>
+                <span class="mini-ipucu">📝 Not: Cümle analizi yaparken yüklem ve fiilimsilere dikkat.</span>
+            </div>
+            <div class="ders-saati esit-agirlik">
+                <strong>3️⃣ ODAK (AYT): 🐎 İlk Türk Dünyası & İslamiyet’in Doğuşu</strong>
+                <span class="mini-ipucu">🕌 Not: Dört Halife dönemindeki gelişmeleri kronolojik olarak sırala.</span>
+            </div>
+            <div class="ders-saati mat">
+                <strong>4️⃣ STRATEJİ: ➕ MAT (Sadece Mat) + 📝 Paragraf Çöz</strong>
+                <span class="mini-ipucu">🌟 Ödülün: Yeni bir oje sürmek!</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <div class="accordion-header">GÜN 5: Sınıflandırma ve İklim 🌡</div>
+        <div class="accordion-content">
+            <div class="ders-saati sayisal">
+                <strong>1️⃣ ODAK (TYT): 🐸 Canlıların Sınıflandırılması</strong>
+                <span class="mini-ipucu">🐒 Dikkat: Filogenetik sınıflandırma basamaklarını sırasıyla öğren.</span>
+            </div>
+            <div class="ders-saati esit-agirlik">
+                <strong>2️⃣ ODAK (TYT/AYT): ☀ Atmosfer ve Sıcaklık & İklimler</strong>
+                <span class="mini-ipucu">💨 Not: Yükselti ve nemin sıcaklık üzerindeki etkisini karşılaştır.</span>
+            </div>
+            <div class="ders-saati esit-agirlik">
+                <strong>3️⃣ ODAK (AYT): 🕌 Türk-İslam Devletleri & Selçuklu Türkiyesi</strong>
+                <span class="mini-ipucu">📜 Not: Karahanlılar, Gazneliler ve Selçukluların kültürel yapılarını kıyasla.</span>
+            </div>
+            <div class="ders-saati strateji">
+                <strong>4️⃣ STRATEJİ: 🎯 Anlamadığı Konuya Bak + 📖 Kitap Oku & 📝 Paragraf Çöz</strong>
+                <span class="mini-ipucu">🌟 Ödülün: Haftalık deneme çözümü için kendine güzel bir müzik listesi hazırla!</span>
+            </div>
+        </div>
+    </div>
+    
+    <div class="accordion-item">
+        <div class="accordion-header">GÜN 6: Şiir ve Osmanlı Kuruluş Yolu 🏹</div>
+        <div class="accordion-content">
+            <div class="ders-saati sayisal">
+                <strong>1️⃣ ODAK (AYT): 🧬 Hücrede Bölünme – Üreme</strong>
+                <span class="mini-ipucu">🤯 Dikkat: Mayoz ve Mitoz arasındaki fark tablosunu çizerek ezberle.</span>
+            </div>
+            <div class="ders-saati sozel">
+                <strong>2️⃣ ODAK (AYT): 📝 Şiir Bilgisi & Edebi Sanatlar</strong>
+                <span class="mini-ipucu">🎶 Not: Başlıca söz sanatlarının (teşbih, istiare vb.) örneklerini oku.</span>
+            </div>
+            <div class="ders-saati esit-agirlik">
+                <strong>3️⃣ ODAK (AYT): ⚔ Beylikten Devlete Osmanlı Siyaseti & Savaşçılar/Askerler</strong>
+                <span class="mini-ipucu">🏇 Not: Osman Gazi'den I. Murat'a kadar olan siyasi gelişmeleri kronolojik sıraya koy.</span>
+            </div>
+            <div class="ders-saati mat">
+                <strong>4️⃣ STRATEJİ: ➕ MAT (Sadece Mat) + 📝 Paragraf Çöz</strong>
+                <span class="mini-ipucu">🌟 Ödülün: En sevdiğin atıştırmalıktan bir tane al!</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <div class="accordion-header">GÜN 7: Kalıtım ve Dünya Gücü Osmanlı 🚢</div>
+        <div class="accordion-content">
+            <div class="ders-saati sayisal">
+                <strong>1️⃣ ODAK (AYT): 👨‍👩‍👧 Kalıtım</strong>
+                <span class="mini-ipucu">🩸 Dikkat: Kan grupları ve eşeye bağlı kalıtım konularına detaylı çalış.</span>
+            </div>
+            <div class="ders-saati esit-agirlik">
+                <strong>2️⃣ ODAK (AYT): ♻ Ekosistem Unsurları & Enerji Akışı/Madde Döngüsü</strong>
+                <span class="mini-ipucu">🔗 Not: Azot, Karbon ve Su döngülerini şema çizerek tekrar et.</span>
+            </div>
+            <div class="ders-saati esit-agirlik">
+                <strong>3️⃣ ODAK (AYT): 👑 Osmanlı Medeniyeti & Dünya Gücü Osmanlı</strong>
+                <span class="mini-ipucu">📜 Not: Fatih ve Kanuni dönemindeki fetihler ve anlaşmalar kilit.</span>
+            </div>
+            <div class="ders-saati strateji">
+                <strong>4️⃣ STRATEJİ: 🎯 Anlamadığı Konuya Bak + 📖 Kitap Oku & 📝 Paragraf Çöz</div>
+                <span class="mini-ipucu">🌟 Ödülün: 15 dakikalık kısa bir YouTube videosu izle.</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <div class="accordion-header">GÜN 8: Bitki Biyolojisi ve Klasik Düzen 🏛</div>
+        <div class="accordion-content">
+            <div class="ders-saati sayisal">
+                <strong>1️⃣ ODAK (AYT): 🌿 Bitki Biyolojisi</strong>
+                <span class="mini-ipucu">🌷 Dikkat: Fotosentez ve Solunum denklemlerini asla karıştırma.</span>
+            </div>
+            <div class="ders-saati esit-agirlik">
+                <strong>2️⃣ ODAK (AYT): 👨‍⚖ Sultan ve Osmanlı Merkez Teşkilatı & Klasik Çağda Osmanlı Toplum Düzeni</strong>
+                <span class="mini-ipucu">⚖ Not: Divan-ı Hümayun üyelerinin görevlerini ve Eyalet sistemini ezberle.</span>
+            </div>
+            <div class="ders-saati esit-agirlik">
+                <strong>3️⃣ ODAK (TYT): 🗺 Doğa ve İnsan & Coğrafi Konum</strong>
+                <span class="mini-ipucu">📍 Not: Türkiye'nin matematik ve özel konumunun sonuçlarını tekrar et.</span>
+            </div>
+            <div class="ders-saati mat">
+                <strong>4️⃣ STRATEJİ: ➕ MAT (Sadece Mat) + 📝 Paragraf Çöz</strong>
+                <span class="mini-ipucu">🌟 Ödülün: Oda arkadaşına veya ailene küçük bir sürpriz yap!</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <div class="accordion-header">GÜN 9: Modern Çağ ve Son Çevresel Konular 🌋</div>
+        <div class="accordion-content">
+            <div class="ders-saati sayisal">
+                <strong>1️⃣ ODAK (AYT): 🐘 Ekosistem (Biyoloji)</strong>
+                <span class="mini-ipucu">🐅 Dikkat: Popülasyon ve komünite ekolojisi kavramlarını ayırt et.</span>
+            </div>
+            <div class="ders-saati esit-agirlik">
+                <strong>2️⃣ ODAK (TYT/AYT): 🌋 Ekstrem Doğa Olayları & Küresel İklim Değişimi</strong>
+                <span class="mini-ipucu">🌡 Not: İklim değişikliğinin nedenleri ve sonuçlarına odaklan.</span>
+            </div>
+            <div class="ders-saati esit-agirlik">
+                <strong>3️⃣ ODAK (AYT): ⚖ Değişen Dünya Dengeleri & Değişim Çağında Avrupa ve Osmanlı</strong>
+                <span class="mini-ipucu">💸 Not: Lale Devri ve Islahat Fermanı'nın içeriklerini hatırla.</span>
+            </div>
+            <div class="ders-saati strateji">
+                <strong>4️⃣ STRATEJİ: 🎯 Anlamadığı Konuya Bak + 📖 Kitap Oku & 📝 Paragraf Çöz</div>
+                <span class="mini-ipucu">🌟 Ödülün: Sevdiğin bir sosyal medya hesabını 15 dakika kontrol et.</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <div class="accordion-header">GÜN 10: FİNAL! Eksikleri Kapatıyoruz 🥳</div>
+        <div class="accordion-content">
+            <div class="ders-saati sayisal">
+                <strong>1️⃣ ODAK (TYT/AYT): 🌟 GENEL TEKRAR ve Soru Çözümü</strong>
+                <span class="mini-ipucu">📚 Bu saatte tüm sayısal konuların zayıf noktalarına hızlıca bak.</span>
+            </div>
+            <div class="ders-saati esit-agirlik">
+                <strong>2️⃣ ODAK (AYT): 🏛 Denge Stratejisi & Devrimler Çağında Değişen İlişkiler</strong>
+                <span class="mini-ipucu">📜 Not: Osmanlı'nın son yüzyıllardaki denge politikasını özetle.</span>
+            </div>
+            <div class="ders-saati esit-agirlik">
+                <strong>3️⃣ ODAK (AYT): 🏭 Sermaye ve Emek, Gündelik Hayat, XX. Yüzyıl Osmanlı & Dünya</strong>
+                <span class="mini-ipucu">💡 Not: Sanayi İnkılabı'nın toplumsal sonuçlarını hatırla.</span>
+            </div>
+            <div class="ders-saati strateji">
+                <strong>4️⃣ STRATEJİ: 🎉 KUTLAMA SAATİ! (Eksiklerini Kontrol Et, Kendini Ödüllendir!)</strong>
+                <span class="mini-ipucu">🌟 Ödülün: Haftayı bitirdin! Tüm gün serbest mola ve dinlenme!</span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            var headers = document.querySelectorAll('.accordion-header');
+            headers.forEach(function(header) {
+                header.addEventListener('click', function() {
+                    var content = this.nextElementSibling;
+                    if (content.style.display === "block") {
+                        content.style.display = "none";
+                    } else {
+                        content.style.display = "block";
+                    }
+                });
+            });
+        });
+    </script>
+
+    <div style="text-align: center; margin-top: 30px; padding: 18px; border: 2px solid #5d4037; border-radius: 10px; background-color: #ffffff;">
+        <h3 style="color: #5d4037;">🧠 Günlük Çalışma Ritmi ve Görevler 🧠</h3>
+        <p style="font-size: 1.1em; color: #5d4037;">Her bir ODAK bloğu için kendine *minimum 90 dakika* ayır. Arada *15 dakikalık nefes molası* ver!</p>
+        
+        <hr style="border-top: 1px dashed #d7ccc8; margin: 15px 0;">
+
+        <h4 style="color: #e91e63;">✨ Günlük Zorunlu Görevlerin ✨</h4>
+        <ul style="list-style-type: none; padding: 0; text-align: left; max-width: 300px; margin: 0 auto;">
+            <li style="margin-bottom: 8px;">📚 **Kitap Okuma:** Günde en az **20 sayfa** (Sınav dışı bir kitap olsun, zihnini dinlendirir).</li>
+            <li style="margin-bottom: 8px;">✅ **Paragraf Çözümü:** Günde en az **20-25 adet** paragraf sorusu. (Rutini asla bozma!)</li>
+            <li style="margin-bottom: 8px;">📌 **Konu Kontrol:** Çalışmaya başlamadan önce, dünün en zorlandığın 1 konusunu **5 dakikalık hızlı tekrar** et.</li>
+        </ul>
+
+        <hr style="border-top: 1px dashed #d7ccc8; margin: 15px 0;">
+
+        <h4 style="color: #ab47bc;">💖 Motivasyon Konuşması 💖</h4>
+        <blockquote style="font-style: italic; color: #4a148c; border-left: 3px solid #ab47bc; padding-left: 10px; margin: 15px 0;">
+            "Unutma, değerli olan saatlerce oturmak değil, o saatleri **verimli** kullanmak. Sen zekisin, sen yeteneklisin. Bugünü en iyi şekilde değerlendir ve kendine her adımı için teşekkür et. **Yavaş ilerle, ama asla durma!**"
+        </blockquote>
+    </div>
+
+</body>
+</html>
